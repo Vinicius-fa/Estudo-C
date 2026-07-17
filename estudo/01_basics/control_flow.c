@@ -13,7 +13,7 @@ int main() {
     }
 
     // --- switch ---
-    int day = 3;
+    int day = 5;
     switch (day) {
         case 1: printf("Monday\n");    break;
         case 2: printf("Tuesday\n");   break;
